@@ -22,8 +22,8 @@ Here are some ideas to get you started:
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"></a>
 
 <p style='text-align: justify;'>
-  I am an IT Engineer with a strong foundation in Python-driven automation, IT Support and data analytics. My work focuses on building efficient, 
-  reliable solutions that streamline operations, improve system performance, and transform raw data into actionable insights. I have hands-on experience  
+  I am an enthusiast with a strong foundation in Python-driven automation, IT Support and data analytics. My work focuses on building efficient, 
+  reliable solutions that streamline operations, improve system performance, and transform data into research & industry insights. I have hands-on experience  
   using Python for task automation, log analysis, data cleaning, and analytical workflows, as well as working with structured data using SQL and  
   advanced spreadsheet tools. I am currently working on <b>Till_Script</b> as a <b>Reliability Engineer</b>.
 </p>
